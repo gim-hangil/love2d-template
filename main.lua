@@ -2,17 +2,17 @@ if arg[2] == "debug" then
     require("lldebugger").start()
 end
 
-local GameState, Test
+local GameState, Menu
 
 function love.load()
 	love.graphics.setDefaultFilter('nearest', 'nearest')
 
 	GameState = require('lib.hump.gamestate')
 
-	Test = require('src.states.test')
+	Menu = require('src.states.menu')
 
 	GameState.registerEvents()
-	GameState.switch(Test())
+	GameState.switch(Menu())
 end
 
 function love.resize(w, y)

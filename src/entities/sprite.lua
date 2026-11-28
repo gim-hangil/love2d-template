@@ -1,5 +1,5 @@
 local Base = require('lib.knife.base')
-local Vector = require('lib.knife.vector')
+local Vector = require('lib.hump.vector')
 
 ---@class Sprite: Base
 ---@field position Vector

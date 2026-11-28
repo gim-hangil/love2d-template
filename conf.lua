@@ -1,7 +1,7 @@
 TITLE = "Untitled"
-WIDTH = 160
-HEIGHT = 90
-SCALE = 3
+WIDTH = 64
+HEIGHT = 64
+SCALE = 5
 
 function love.conf(t)
 	t.identity = nil
