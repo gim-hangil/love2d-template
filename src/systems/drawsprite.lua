@@ -1,10 +1,10 @@
 local System = require('lib.knife.system')
 
 return System(
-	{ 'sprite', 'position' },
-	function (sprite, position)
+	{ 'image', 'position' },
+	function (image, position)
 		local x, y = position:unpack()
-		local w, h = sprite:getDimensions()
-		love.graphics.draw(sprite, math.floor(x - w / 2), math.floor(y - h / 2))
+		local w, h = image:getDimensions()
+		love.graphics.draw(image, math.floor(x - w / 2), math.floor(y - h / 2))
 	end
 )
