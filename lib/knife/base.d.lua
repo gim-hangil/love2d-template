@@ -2,7 +2,7 @@
 
 ---@class Base
 ---@overload fun(): Base
-Base = {}
+local Base = {}
 
 ---@param o? table
 ---@return Base

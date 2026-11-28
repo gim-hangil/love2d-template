@@ -4,6 +4,7 @@ local Vector = require('lib.hump.vector')
 ---@class Sprite: Base
 ---@field position Vector
 ---@field image love.Image
+---@overload fun(filename: string, x: number, y: number): Sprite
 local Sprite = Base:extend({
 	position = Vector(),
 	image = nil,
